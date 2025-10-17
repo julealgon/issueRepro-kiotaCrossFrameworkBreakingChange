@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Worker">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Hosting" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\julealgon.KiotaCrossFrameworkBreakingChange.Library\julealgon.KiotaCrossFrameworkBreakingChange.Library.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+    <File Path="Directory.Build.props" />
+    <File Path="Directory.Packages.props" />
+  </Folder>
+  <Folder Name="/Solution Items/.config/">
+    <File Path=".config/dotnet-tools.json" />
+  </Folder>
+  <Project Path="src/julealgon.KiotaCrossFrameworkBreakingChange.Api/julealgon.KiotaCrossFrameworkBreakingChange.Api.csproj" Id="253cdfcf-5735-4237-8ebd-68e37cade683" />
+  <Project Path="src/julealgon.KiotaCrossFrameworkBreakingChange.Library/julealgon.KiotaCrossFrameworkBreakingChange.Library.csproj" Id="0b88cf0d-94f4-4f18-ae56-3f366bca593b" />
+  <Project Path="src/julealgon.KiotaCrossFrameworkBreakingChange.Worker/julealgon.KiotaCrossFrameworkBreakingChange.Worker.csproj" />
+</Solution>
